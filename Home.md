@@ -2,19 +2,19 @@ Welcome to the Automated-Multi-Node-Apache-and-MariaDB-Deployment-with-Ansible W
 
 
 
-Objective:
-The objective of this project is to automate the deployment of a web server (Apache) and a database server (MariaDB) across multiple nodes using Ansible. The configuration should ensure that:
+## Objective:
+### The objective of this project is to automate the deployment of a web server (Apache) and a database server (MariaDB) across multiple nodes using Ansible. The configuration should ensure that:
 
-Apache is installed and configured on two managed nodes (web servers).
-MariaDB is installed and configured on two managed nodes (database servers).
-Firewall rules are applied to allow HTTP traffic on the web servers and MySQL traffic on the database servers.
-Apache is configured to serve a custom index.html file.
-Services (Apache and MariaDB) are started and enabled to run on boot.
-Changes to service configurations will automatically trigger service restarts.
-By using Ansible roles, this project ensures modularity, reusability, and consistency across multiple nodes.
+* Apache is installed and configured on two managed nodes (web servers).
+* MariaDB is installed and configured on two managed nodes (database servers).
+* Firewall rules are applied to allow HTTP traffic on the web servers and MySQL traffic on the database servers.
+* Apache is configured to serve a custom index.html file.
+* Services (Apache and MariaDB) are started and enabled to run on boot.
+* Changes to service configurations will automatically trigger service restarts.
+* By using Ansible roles, this project ensures modularity, reusability, and consistency across multiple nodes.
 
-Steps:
-Setup Inventory and Configuration Files:
+## Steps:
+### Setup Inventory and Configuration Files:
 
 Create an inventory file listing the target nodes (2 for Apache, 2 for MariaDB).
 Create ansible.cfg to configure Ansible settings, like disabling host key checking.
